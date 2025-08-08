@@ -1,0 +1,131 @@
+.footer {
+  background-color: #f8f9fa;
+  padding: 60px 0 20px;
+  color: var(--dark-gray);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.footer-logo {
+  flex: 0 0 300px;
+  margin-bottom: 30px;
+}
+
+.footer-logo img {
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.footer-logo h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: var(--dark-gray);
+}
+
+.footer-logo p {
+  color: var(--medium-gray);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+  justify-content: space-around;
+}
+
+.footer-links-column {
+  margin-bottom: 30px;
+  min-width: 150px;
+}
+
+.footer-links-column h4 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--dark-gray);
+  position: relative;
+}
+
+.footer-links-column h4::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 30px;
+  height: 3px;
+  background-color: var(--primary-blue);
+  border-radius: 3px;
+}
+
+.footer-links-column ul {
+  list-style: none;
+}
+
+.footer-links-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links-column ul li a {
+  color: var(--medium-gray);
+  transition: color 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.footer-links-column ul li a:hover {
+  color: var(--primary-blue);
+}
+
+.social-links li a {
+  display: flex;
+  align-items: center;
+}
+
+.footer-bottom {
+  border-top: 1px solid #e1e4e8;
+  padding-top: 20px;
+  text-align: center;
+  color: var(--medium-gray);
+  font-size: 0.9rem;
+}
+
+.footer-bottom p {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+  }
+  
+  .footer-logo {
+    flex: 0 0 100%;
+    margin-bottom: 40px;
+  }
+  
+  .footer-links {
+    flex-direction: column;
+  }
+  
+  .footer-links-column {
+    margin-bottom: 30px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 40px 0 20px;
+  }
+}

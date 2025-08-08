@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- GDG Logo - Simplified version -->
+  <g>
+    <!-- Blue part -->
+    <path fill="#4285F4" d="M286,256 L428,68 C450,98 462,138 462,181 C462,224 450,264 428,294 L286,256 Z" />
+    
+    <!-- Red part -->
+    <path fill="#EA4335" d="M90,294 C68,264 56,224 56,181 C56,138 68,98 90,68 L232,181 L90,294 Z" />
+    
+    <!-- Yellow part -->
+    <path fill="#FBBC05" d="M248,350 L90,68 L232,68 L390,350 L248,350 Z" />
+    
+    <!-- Green part -->
+    <path fill="#34A853" d="M390,350 L248,350 L178,450 C205,462 235,468 266,468 C297,468 327,462 354,450 L390,350 Z" />
+  </g>
+</svg>
